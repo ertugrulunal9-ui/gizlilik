@@ -1,3 +1,3 @@
 # Gizlilik politikaları
 
-- [Belge Temizleyici](belge-temizleyici/)
+- [Belge Karart](belge-karart/)
